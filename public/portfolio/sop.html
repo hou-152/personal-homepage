@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>求职邪修 SOP · 岗位调研（原文第 1 步）</title>
+<style>
+:root { --ink:#14171c; --muted:#5c6673; --line:#e3ded2; --card:#fffdf7; --paper:#f8f5ee; --accent:#c8462e; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; color:var(--ink); background:var(--paper); line-height:1.7; }
+main { max-width:1180px; margin:0 auto; padding:26px 20px 70px; }
+a { color:var(--ink); }
+.kicker { color:var(--accent); font-size:13px; letter-spacing:.08em; font-weight:700; margin:0 0 6px; }
+h1 { font-size:clamp(26px,4vw,38px); line-height:1.25; margin:0 0 10px; }
+h2 { font-size:20px; margin:30px 0 10px; padding-top:6px; border-top:2px solid var(--ink); display:inline-block; }
+h3 { font-size:16px; margin:18px 0 8px; }
+.lede { color:#333; font-size:16px; }
+.meta { color:var(--muted); font-size:13px; margin:6px 0 18px; }
+.stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:16px 0 8px; }
+.stat { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; }
+.stat b { display:block; font-size:24px; line-height:1.2; }
+.stat span { color:var(--muted); font-size:12px; }
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+@media (max-width:800px) { .grid2 { grid-template-columns:1fr; } }
+.panel { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 16px; }
+ol, ul { padding-left:20px; margin:6px 0; }
+li { margin:3px 0; }
+table { width:100%; border-collapse:collapse; font-size:13px; margin:8px 0; }
+th,td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; }
+th { background:#f0ece2; white-space:nowrap; }
+td.num { text-align:right; white-space:nowrap; }
+.two-col { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+@media (max-width:800px) { .two-col { grid-template-columns:1fr; } }
+.note { font-size:12px; color:var(--muted); }
+.nav { display:flex; flex-wrap:wrap; gap:8px; margin:8px 0 16px; }
+.nav a { text-decoration:none; background:var(--card); border:1px solid var(--line); border-radius:999px; padding:4px 12px; font-size:13px; }
+.nav a:hover { border-color:var(--accent); }
+.tag { display:inline-block; font-size:12px; padding:1px 8px; border-radius:999px; border:1px solid var(--line); margin-right:4px; }
+.foot { font-size:12px; color:var(--muted); margin-top:26px; }
+code { background:#ece7db; padding:1px 6px; border-radius:4px; font-size:12px; }
+@media (prefers-color-scheme:dark) { body { background:#16181c; color:#eee; } .panel,.stat { background:#1f2228; border-color:#343941; } a { color:#eee; } th { background:#2a2e35; } .lede { color:#c9cdd3; } .meta,.stat span,.foot,.note { color:#9aa2ad; } code { background:#2c3038; } }
+</style>
+</head>
+<body>
+<main>
+<p class="kicker"><a href="index.html">← 作品集</a> · 求职 SOP · 第 1 步 / 共 8 步</p>
+<h1>原文第 1 步：岗位调研 · 30 个岗位名 · 高频要求 · 职业画像</h1>
+<p class="lede">原文口径：先让 AI 统计 400 个岗位 → 列 30–40 个岗位名 → 高频 10 个 → 薪资/地址/JD → 常逛的网站 → 画职业画像。本页按此口径用本机 GhostJob 库算出，数据截至 2026-11-19。</p>
+<p class="meta">数据源：<code>~/.ghost-job/accounts/nhleus6x/db.sqlite3</code>（1,005 条岗位、874 条有 JD 全文）｜口径：标题含「实习」、深圳/广州、JD 非空 = 691 条（深圳 571、广州 120）｜生成：2026-12-15</p>
+
+<div class="stats">
+  <div class="stat"><b>1,005</b><span>岗位总数（GhostJob 库）</span></div>
+  <div class="stat"><b>874</b><span>有 JD 全文</span></div>
+  <div class="stat"><b>691</b><span>深广·带「实习」·有 JD</span></div>
+  <div class="stat"><b>72</b><span>学历写大专/不限（689 无硬本科）</span></div>
+  <div class="stat"><b>64</b><span>其中未投（可直投）</span></div>
+  <div class="stat"><b>88</b><span>已投</span></div>
+</div>
+<div class="nav">
+<a href="#names">① 岗位名 Top 10</a><a href="#names40">② 30–40 个岗位名</a><a href="#req">③ 要求 Top 10</a><a href="#table">④ 要求频次表</a><a href="#address">⑤ 地址表</a><a href="#community">⑥ 常逛的网站</a><a href="#tags">⑦ 岗位标签</a><a href="#targets">⑧ 今天可投</a><a href="#portrait">⑨ 职业画像</a><a href="#todo">⑩ 还没做的</a>
+</div>
+
+<h2 id="names">① 岗位名 Top 10（691 条，归一后计数）</h2>
+<div class="two-col">
+<div class="panel"><table>
+<thead><tr><th>#</th><th>岗位名</th><th class="num">条数</th></tr></thead><tbody>
+<tr><td>1</td><td>算法实习生</td><td class="num">17</td></tr><tr><td>2</td><td>AI产品经理实习生</td><td class="num">7</td></tr><tr><td>3</td><td>AI产品实习生</td><td class="num">7</td></tr><tr><td>4</td><td>感知算法实习生</td><td class="num">7</td></tr><tr><td>5</td><td>AI应用开发实习生</td><td class="num">6</td></tr><tr><td>6</td><td>新媒体运营实习生</td><td class="num">6</td></tr><tr><td>7</td><td>GYLP</td><td class="num">6</td></tr><tr><td>8</td><td>设计实习生</td><td class="num">5</td></tr><tr><td>9</td><td>工业设计实习生</td><td class="num">5</td></tr><tr><td>10</td><td>后端开发实习生</td><td class="num">5</td></tr>
+</tbody></table></div>
+<div class="panel">
+<h3>读法</h3>
+<ul>
+<li>第一名「算法实习生」17 条，但多为感知/具身/视觉算法，与你的材料对不上。</li>
+<li>真正和你对口的：<b>AI 产品经理实习生 7、AI 产品实习生 7、AI 应用开发实习生 6、产品实习生 5、AI 产品经理 3</b>。</li>
+<li>标题含「产品」且带「实习」的共 97 条，其中 AI 相关 51 条、含「AI 产品」38 条、含「产品经理」29 条。</li>
+<li>岗位名极碎：归一后 498 个不同名字——所以要列到 30–40 个，再找高频 10 个。</li>
+</ul>
+</div>
+</div>
+
+<h2 id="names40">② 30–40 个岗位名清单（归一后 Top 40）</h2>
+<div class="panel"><table>
+<thead><tr><th>#</th><th>岗位名</th><th class="num">条数</th><th>#</th><th>岗位名</th><th class="num">条数</th></tr></thead><tbody>
+<tr><td>1</td><td>算法实习生</td><td class="num">17</td><td>21</td><td>机械结构工程师</td><td class="num">4</td></tr><tr><td>2</td><td>AI产品经理实习生</td><td class="num">7</td><td>22</td><td>智驾系统项目管理实习生</td><td class="num">4</td></tr><tr><td>3</td><td>AI产品实习生</td><td class="num">7</td><td>23</td><td>前端开发实习生</td><td class="num">4</td></tr><tr><td>4</td><td>感知算法实习生</td><td class="num">7</td><td>24</td><td>跨境电商运营实习生</td><td class="num">3</td></tr><tr><td>5</td><td>AI应用开发实习生</td><td class="num">6</td><td>25</td><td>数据标注实习生</td><td class="num">3</td></tr><tr><td>6</td><td>新媒体运营实习生</td><td class="num">6</td><td>26</td><td>亚马逊运营实习生</td><td class="num">3</td></tr><tr><td>7</td><td>GYLP</td><td class="num">6</td><td>27</td><td>短视频运营实习生</td><td class="num">3</td></tr><tr><td>8</td><td>设计实习生</td><td class="num">5</td><td>28</td><td>HR招聘实习生</td><td class="num">3</td></tr><tr><td>9</td><td>工业设计实习生</td><td class="num">5</td><td>29</td><td>招聘实习生</td><td class="num">3</td></tr><tr><td>10</td><td>后端开发实习生</td><td class="num">5</td><td>30</td><td>视觉算法实习生</td><td class="num">3</td></tr><tr><td>11</td><td>产品实习生</td><td class="num">5</td><td>31</td><td>HR实习生</td><td class="num">3</td></tr><tr><td>12</td><td>AI全栈开发实习生</td><td class="num">5</td><td>32</td><td>SSC人力资源共享服务实习生</td><td class="num">3</td></tr><tr><td>13</td><td>机械结构实习生</td><td class="num">5</td><td>33</td><td>行政实习生</td><td class="num">3</td></tr><tr><td>14</td><td>具身智能算法实习生</td><td class="num">5</td><td>34</td><td>UI设计实习生</td><td class="num">3</td></tr><tr><td>15</td><td>视频剪辑实习生</td><td class="num">4</td><td>35</td><td>全球青年领袖计划</td><td class="num">3</td></tr><tr><td>16</td><td>ai产品实习生</td><td class="num">4</td><td>36</td><td>用户运营实习生</td><td class="num">3</td></tr><tr><td>17</td><td>数据采集实习生</td><td class="num">4</td><td>37</td><td>测试实习生</td><td class="num">3</td></tr><tr><td>18</td><td>人力资源实习生</td><td class="num">4</td><td>38</td><td>全栈开发工程师</td><td class="num">3</td></tr><tr><td>19</td><td>硬件开发实习生</td><td class="num">4</td><td>39</td><td>AI产品经理</td><td class="num">3</td></tr><tr><td>20</td><td>软件开发实习生</td><td class="num">4</td><td>40</td><td>导航算法实习生</td><td class="num">3</td></tr>
+</tbody></table>
+<p class="note">归一方式：去掉括号、/、|、- 后缀后计数。完整 498 个岗位名可按文末命令导出。</p>
+</div>
+
+<h2 id="req">③ 高频要求 Top 10（JD 正文关键词命中，691 条）</h2>
+<div class="grid2">
+<div class="panel"><table>
+<thead><tr><th>#</th><th>关键词</th><th class="num">命中条数</th></tr></thead><tbody>
+<tr><td>1</td><td>沟通</td><td class="num">396</td></tr><tr><td>2</td><td>测试</td><td class="num">227</td></tr><tr><td>3</td><td>Python</td><td class="num">221</td></tr><tr><td>4</td><td>运营</td><td class="num">203</td></tr><tr><td>5</td><td>责任心</td><td class="num">175</td></tr><tr><td>6</td><td>文档</td><td class="num">172</td></tr><tr><td>7</td><td>学习能力</td><td class="num">170</td></tr><tr><td>8</td><td>执行力</td><td class="num">128</td></tr><tr><td>9</td><td>大模型</td><td class="num">121</td></tr><tr><td>10</td><td>Agent</td><td class="num">119</td></tr>
+</tbody></table></div>
+<div class="panel"><h3>对你意味着什么</h3><ul>
+<li>前 10 里 7 个通用能力词：沟通、运营、责任心、文档、学习能力、执行力、团队协作；<b>「大模型」是门票（121），「文档 + Python + 沟通」是筛子</b>。</li>
+<li>你的强项：文档（7 张表、21 条规则、130 行交接）、数据清洗与批处理（3 万张图 98.48%）、规则与评测。</li>
+<li>你的短板：英语 85、Git 95、剪辑 84、SQL 43、原型 60（Figma 无证据）。作品集只讲文档/规则/批处理，别硬碰算法。</li>
+<li>「跨部门沟通」只有 12 条：不要写「跨部门协作经验」，写「能把需求讲清楚、能交接」。</li>
+</ul></div>
+</div>
+
+<h2 id="table">④ 要求频次表（原文的「本科以上出现 30 次」类）</h2>
+<div class="panel"><table>
+<thead><tr><th>要求</th><th class="num">命中条数</th><th class="num">占 691</th></tr></thead><tbody>
+<tr><td>学历字段「本科」</td><td class="num">501</td><td class="num">72.5%</td></tr><tr><td>学历字段「硕士」</td><td class="num">100</td><td class="num">14.5%</td></tr><tr><td>学历字段「大专」</td><td class="num">66</td><td class="num">9.6%</td></tr><tr><td>学历字段「学历不限」</td><td class="num">14</td><td class="num">2.0%</td></tr><tr><td>JD 明写「本科及以上」等</td><td class="num">259</td><td class="num">37.5%</td></tr><tr><td>JD 明写「大专及以上」等</td><td class="num">33</td><td class="num">4.8%</td></tr><tr><td>JD 写「每周 5 天」</td><td class="num">53</td><td class="num">7.7%</td></tr><tr><td>JD 写「6 个月/六个月」</td><td class="num">61</td><td class="num">8.8%</td></tr><tr><td>JD 写「3 个月/三个月」</td><td class="num">158</td><td class="num">22.9%</td></tr><tr><td>JD 写「27 届」</td><td class="num">65</td><td class="num">9.4%</td></tr><tr><td>JD 写「在校/应届」</td><td class="num">151</td><td class="num">21.9%</td></tr>
+</tbody></table>
+<p class="note">学历字段是招聘方要求的学历档位，不是候选人学历；JD 明写本科与学历字段有重叠。</p>
+</div>
+
+<h2 id="address">⑤ 地址表（目标向 14 条样例；691 条里 687 条有 address）</h2>
+<div class="panel"><table>
+<thead><tr><th>公司</th><th>岗位</th><th>工作地址</th><th>日薪</th><th>学历</th><th>链接</th></tr></thead><tbody>
+<tr><td>智维深算</td><td>AI 业务拓展与运营实习生</td><td>广州·增城区·中新</td><td>120-130元/天</td><td>学历不限</td><td><a href="https://www.zhipin.com/job_detail/780ae82dc0f24dfa0nxz2tW9E1BS.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>杭州西努</td><td>AIGC内容设计实习生（美妆+双休）</td><td>深圳·龙岗区·布吉</td><td>150-200元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/e234c87aef449c900nxz0ty4F1pX.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>曜感创新</td><td>数据标注实习生</td><td>深圳·南山区·科技园</td><td>150-200元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/04526fa3ac60f8610nx42dy9E1tU.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>索玛具身智能</td><td>遥操作数据采集实习生（实习转正）</td><td>深圳·南山区·科技园</td><td>200-250元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/1f43b87f900171210nN92d66GVpU.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>深圳宜居优品有限公司</td><td>跨境电商助理/实习生助理/产品开发美工助理</td><td>深圳·龙华区·龙华</td><td>140-150元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/6ea0aba0a648b78c0nx43tW5FFZZ.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>厦门艾米诺科技</td><td>数据采集实习生</td><td>深圳·南山区·科技园</td><td>200-250元/天</td><td>学历不限</td><td><a href="https://www.zhipin.com/job_detail/fbcead21a9a1a81d0nx83N-5ElJZ.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>飞数方程</td><td>AIGC视觉设计师实习生(服装图片与视频方向)</td><td>广州·天河区·棠下</td><td>120-170元/天</td><td>学历不限</td><td><a href="https://www.zhipin.com/job_detail/62bfa7c23638dcf40nxz3tq4FVtX.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>艾瓦智能</td><td>新媒体运营 / 社媒运营实习生</td><td>广州·越秀区·东风西</td><td>150-200元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/d5cb56d9bea706340nJz3N-5F1RY.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>自变量机器人</td><td>【夜班】数据采集员（实习）</td><td>深圳·宝安区·西乡</td><td>250-260元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/498db75efb2ed52e0nx_2dy-FlVS.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>深圳翔东粤跨境电...</td><td>跨境电商运营实习生（TIKTOK直播运营方向）</td><td>深圳·龙岗区·坂田</td><td>100-110元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/a40acda4c511b7840nxz2N-7GVpR.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>深圳市槿沐科技</td><td>跨境电商运营助理实习生</td><td>深圳·南山区·西丽</td><td>120-150元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/13f38783b92dc6760nF-2dy1FltY.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>九子木业</td><td>新媒体小红书得物电商运营助理实习生兼职</td><td>深圳·罗湖区·东晓</td><td>140-250元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/a6a7d8cd26af3bee0nJy3967FlVV.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>和嘉拓科技</td><td>亚马逊运营实习生</td><td>深圳·龙华区·观澜</td><td>100-150元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/9f4e307123a3c5210nR80t25GVVU.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>深圳飞轮科技有限公司</td><td>短视频运营实习生</td><td>深圳·宝安区·西乡</td><td>150-200元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/d873362763017ee50nB509-9EVRV.html" target="_blank" rel="noreferrer">BOSS</a></td></tr>
+</tbody></table>
+<p class="note">完整 687 条地址可用文末命令导出。投前请打开链接复核是否仍在招（库里全部是 11-17 至 11-19 的）。</p>
+</div>
+
+<h2 id="community">⑥ 常逛的网站/社区（JD 正文里提到的平台）</h2>
+<div class="grid2">
+<div class="panel"><table>
+<thead><tr><th>平台</th><th class="num">命中条数</th></tr></thead><tbody>
+<tr><td>小红书</td><td class="num">41</td></tr><tr><td>抖音</td><td class="num">42</td></tr><tr><td>GitHub</td><td class="num">44</td></tr><tr><td>X（Twitter）</td><td class="num">25</td></tr><tr><td>LinkedIn</td><td class="num">10</td></tr><tr><td>B站</td><td class="num">10</td></tr><tr><td>微博</td><td class="num">4</td></tr><tr><td>知乎</td><td class="num">3</td></tr><tr><td>即刻</td><td class="num">1</td></tr><tr><td>掘金</td><td class="num">1</td></tr>
+</tbody></table></div>
+<div class="panel"><h3>说明</h3><ul>
+<li>这是 <b>JD 文本提到的平台</b>，不是「候选人常逛的网站」调查。</li>
+<li>AI 产品/开发方向：GitHub 44、X（Twitter）25 是信号；内容/运营方向：小红书 41、抖音 42、B站 10；海外方向：LinkedIn 10。</li>
+<li>真正的「对方常逛」还要去公司官网/社媒核，本轮没做，<b>不写进简历</b>。</li>
+</ul></div>
+</div>
+
+<h2 id="tags">⑦ 按岗位标签筛选（原文「JD 带标签」）</h2>
+<div class="panel"><table>
+<thead><tr><th>标签</th><th class="num">691 条命中</th><th class="num">大专可直投·未投</th></tr></thead><tbody>
+<tr><td>AI 内容/运营</td><td class="num">203</td><td class="num">36</td></tr><tr><td>Agent/智能体产品</td><td class="num">120</td><td class="num">1</td></tr><tr><td>FDE/方案/交付</td><td class="num">101</td><td class="num">11</td></tr><tr><td>AI 视频生成</td><td class="num">39</td><td class="num">6</td></tr><tr><td>漫剧/短剧/动画</td><td class="num">38</td><td class="num">1</td></tr><tr><td>提示词/Prompt</td><td class="num">43</td><td class="num">1</td></tr>
+</tbody></table>
+<p class="note">标签口径为标题+JD 前 400 字正则；命中之间有重叠，不互斥。大专可直投沿用严格口径：学历字段大专/不限且 JD 不写本科硬要求。</p>
+<p><b>读法：</b>AI 内容/运营 203、大专可直投 37；AI 视频生成 52、可投 9；漫剧/短剧 38、可投只有 1 条。原文举例是 AI 视频/漫剧，但你的可投区主要在内容和产品，漫剧不要当主攻。</p>
+</div>
+
+<h2 id="targets">⑧ 今天可直投的岗位（大专/不限，未投，含 JD，14 条）</h2>
+<div class="panel"><table>
+<thead><tr><th>公司</th><th>岗位</th><th>地址</th><th>日薪</th><th>学历</th><th>链接</th></tr></thead><tbody>
+<tr><td>智维深算</td><td>AI 业务拓展与运营实习生</td><td>广州·增城区·中新</td><td>120-130元/天</td><td>学历不限</td><td><a href="https://www.zhipin.com/job_detail/780ae82dc0f24dfa0nxz2tW9E1BS.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>杭州西努</td><td>AIGC内容设计实习生（美妆+双休）</td><td>深圳·龙岗区·布吉</td><td>150-200元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/e234c87aef449c900nxz0ty4F1pX.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>曜感创新</td><td>数据标注实习生</td><td>深圳·南山区·科技园</td><td>150-200元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/04526fa3ac60f8610nx42dy9E1tU.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>索玛具身智能</td><td>遥操作数据采集实习生（实习转正）</td><td>深圳·南山区·科技园</td><td>200-250元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/1f43b87f900171210nN92d66GVpU.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>深圳宜居优品有限公司</td><td>跨境电商助理/实习生助理/产品开发美工助理</td><td>深圳·龙华区·龙华</td><td>140-150元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/6ea0aba0a648b78c0nx43tW5FFZZ.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>厦门艾米诺科技</td><td>数据采集实习生</td><td>深圳·南山区·科技园</td><td>200-250元/天</td><td>学历不限</td><td><a href="https://www.zhipin.com/job_detail/fbcead21a9a1a81d0nx83N-5ElJZ.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>飞数方程</td><td>AIGC视觉设计师实习生(服装图片与视频方向)</td><td>广州·天河区·棠下</td><td>120-170元/天</td><td>学历不限</td><td><a href="https://www.zhipin.com/job_detail/62bfa7c23638dcf40nxz3tq4FVtX.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>艾瓦智能</td><td>新媒体运营 / 社媒运营实习生</td><td>广州·越秀区·东风西</td><td>150-200元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/d5cb56d9bea706340nJz3N-5F1RY.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>自变量机器人</td><td>【夜班】数据采集员（实习）</td><td>深圳·宝安区·西乡</td><td>250-260元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/498db75efb2ed52e0nx_2dy-FlVS.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>深圳翔东粤跨境电...</td><td>跨境电商运营实习生（TIKTOK直播运营方向）</td><td>深圳·龙岗区·坂田</td><td>100-110元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/a40acda4c511b7840nxz2N-7GVpR.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>深圳市槿沐科技</td><td>跨境电商运营助理实习生</td><td>深圳·南山区·西丽</td><td>120-150元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/13f38783b92dc6760nF-2dy1FltY.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>九子木业</td><td>新媒体小红书得物电商运营助理实习生兼职</td><td>深圳·罗湖区·东晓</td><td>140-250元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/a6a7d8cd26af3bee0nJy3967FlVV.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>和嘉拓科技</td><td>亚马逊运营实习生</td><td>深圳·龙华区·观澜</td><td>100-150元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/9f4e307123a3c5210nR80t25GVVU.html" target="_blank" rel="noreferrer">BOSS</a></td></tr><tr><td>深圳飞轮科技有限公司</td><td>短视频运营实习生</td><td>深圳·宝安区·西乡</td><td>150-200元/天</td><td>大专</td><td><a href="https://www.zhipin.com/job_detail/d873362763017ee50nB509-9EVRV.html" target="_blank" rel="noreferrer">BOSS</a></td></tr>
+</tbody></table>
+<p class="note">其中艾瓦智能（新媒体运营，广州）、曜感创新（数据标注，深圳）、索玛具身（数据采集，深圳）、智维深算（AI 业务运营，广州）等见 <a href="module-a.html">案例 A</a> 与 <a href="module-b.html">案例 B</a> 对应的证据。</p>
+</div>
+
+<h2 id="portrait">⑨ 职业画像（一页）</h2>
+<div class="grid2">
+<div class="panel"><h3>AI 产品 / 方案 / 交付（主攻）</h3><ul>
+<li><b>每天交付：</b>需求梳理 → PRD/流程图/原型 → 提需求给研发/算法 → 看数据迭代。</li>
+<li><b>硬门槛：</b>本科 501（72.5%）、大专 66、不限 14；深圳 571 / 广州 120；3 个月起、每周 4–5 天为主。</li>
+<li><b>高频要求：</b>文档 172、PRD 23、需求分析 24、竞品 63、原型 60、大模型 121、Agent 119。</li>
+<li><b>必须展示：</b>一份「问题拆解 → 方案 → 验收 → 结果」案例页 + 一个可点 demo/原型。</li>
+<li><b>我干过什么：</b>7 张表 + 130 行交接；规则 21 条；3 万张图批处理 98.48%。</li>
+<li><b>缺：</b>可点作品集链接（已上线）、原型证据（Figma 零证据）、英语。</li>
+</ul></div>
+<div class="panel"><h3>AI 内容 / 运营（副线，大专可直投）</h3><ul>
+<li><b>每天交付：</b>选题 → 文案/脚本 → 发布 → 数据复盘；账号/社群运营。</li>
+<li><b>高频要求：</b>新媒体 41、内容创作 45、短视频 82、剪辑 84、拍摄 53、工作流 69。</li>
+<li><b>必须展示：</b>真实账号或内容案例 + 数据复盘（艾瓦 JD 直接写「附作品集链接」）。</li>
+<li><b>我干过什么：</b>15 万条社群对话 → 18 议题；3 万张图注；GEO 151 页体检（未上线站）。</li>
+<li><b>缺：</b>拍摄/剪辑证据；英语；账号公开数据出处（N13 禁写「抖音日更/涨粉」）。</li>
+</ul></div>
+</div>
+<div class="panel" style="margin-top:14px"><h3>AI 数据 / 采标 / 评测（跳板）</h3><ul>
+<li><b>要什么：</b>按标注规范执行、质检、写规则；细心与责任心 175、数据标注与清洗 27、评测 82；大专可直投（曜感/索玛/擎羽/广电运通等）。</li>
+<li><b>我干过什么：</b>21 条规则每条带 why/how/source、误判驱动 v1→v14；3 万张图批处理。</li>
+<li><b>结论：</b>投 2–3 条，不当主方向；面试强调规则/质检逻辑，不吹视觉工程。</li>
+</ul></div>
+
+<h2 id="todo">⑩ 还没做的（不藏）</h2>
+<div class="panel"><ul>
+<li>30–40 岗位名表只归一了标题，<b>没有按「AI 视频 / 漫剧」等标签逐条列岗</b>（标签汇总在⑦）。</li>
+<li>「常逛的网站」只查了 JD 文本，<b>没有逐公司核官网/社媒</b>。</li>
+<li>原文第 2 步后的东西：<b>没按岗位族重切作品集模块、没有 2–3 版简历、没有投递与回填、没有面试 brief</b>。</li>
+<li>数据全部是 11-17 至 11-19，今天没有抓新岗。</li>
+</ul></div>
+
+<p class="foot">口径与数字来源：<code>09-岗位名与高频要求Top10_2026-12-15.md</code>、<code>11-原文缺的三张表_2026-12-15.md</code>、<code>10-职业画像v1_2026-12-15.md</code>；原始数据只读，未改库、未投递。若页面数字与文档不一致，以文档与库为准（本页由同一脚本重算）。</p>
+</main>
+</body>
+</html>
