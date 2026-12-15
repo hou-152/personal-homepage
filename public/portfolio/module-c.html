@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>案例 C：把模糊需求拆成 7 张表与 3 个可验收数字</title>
+<style>
+:root { --ink:#14171c; --muted:#5c6673; --line:#e3ded2; --card:#fffdf7; --paper:#f8f5ee; --accent:#c8462e; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; color:var(--ink); background:var(--paper); line-height:1.7; }
+main { max-width: 860px; margin: 0 auto; padding: 28px 20px 64px; }
+a { color: var(--ink); }
+.kicker { color: var(--accent); font-size: 13px; letter-spacing: .08em; margin: 0 0 8px; font-weight: 700; }
+h1 { font-size: clamp(26px, 4.5vw, 40px); line-height: 1.25; margin: 0 0 14px; }
+h2 { font-size: 20px; margin: 28px 0 8px; }
+.lede { font-size: 17px; color: #333; }
+.meta { font-size: 14px; color: var(--muted); }
+.cards { display: grid; gap: 14px; margin-top: 26px; }
+.card { display:block; text-decoration:none; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; }
+.card:hover { border-color: var(--accent); }
+.card h2 { margin: 6px 0; font-size: 18px; }
+.card p { margin: 4px 0; font-size: 14px; color: #444; }
+.card .tag { font-size: 12px; color: var(--accent); font-weight: 700; letter-spacing: .05em; }
+.card .num { font-weight: 700; font-size: 15px; }
+.card .go { display:inline-block; margin-top:6px; color:var(--accent); font-weight:700; font-size:14px; }
+.card.muted { background: #f2efe7; }
+.foot { font-size: 12px; color: var(--muted); margin-top: 28px; }
+section { background: var(--card); border:1px solid var(--line); border-radius: 12px; padding: 4px 18px 14px; margin: 14px 0; }
+table { width:100%; border-collapse: collapse; font-size:14px; margin: 8px 0; }
+th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; }
+th { background:#f0ece2; }
+code { background:#ece7db; padding:1px 5px; border-radius:4px; }
+ul { padding-left: 20px; }
+@media (prefers-color-scheme: dark) { body { background:#16181c; color:#eee; } .card, section { background:#1f2228; border-color:#343941; } .card p, .lede { color:#c9cdd3; } .foot, .meta { color:#9aa2ad; } a { color:#eee; } th { background:#2a2e35; } code { background:#2c3038; } }
+</style>
+</head>
+<body>
+<main>
+<p class="kicker"><a href="index.html">← 作品集</a></p>
+<h1>把一段模糊需求拆成 7 张表与 3 个可验收数字</h1>
+<section><h2>问题</h2><p>甲方原话是「微信能不能自动整理」；这样的需求不能直接开工，要先拆到能验收。</p></section>
+<section><h2>我做了什么</h2>
+<ul>
+<li>拆成 7 张表：需求逐词含义、验收会卡在哪、复合事态、原子事态、三种回复剧本等；把「微信能不能自动整理」拆成三个可验收数：分类准确率、日报被采纳、平均响应时长。</li>
+<li>接需求先反问三类前置条件：个微还是企微、消息量级、能否两周试点。</li>
+<li>10 秒/30 分钟能接手的交接件：130 行，30 秒上手三文件、5 条验证命令、7 条坑、数据不出本机红线。</li>
+<li>用真实数据做了一页客户-facing 样品：5 个规模指标 + 6 步链路逐项标「已自动 / 下一步 / 要人」+ 3 件待客户定。</li>
+<li>本地最小闭环：<code>node mvp/cli.mjs demo</code> 一键出日报、检索页、图片归档；当日 10 个提交。</li>
+</ul>
+</section>
+<section><h2>证据</h2><p>7 张表；3 个验收数字；130 行交接；客⼾样品 5 指标 / 6 步状态 / 3 待定；本地 demo 与 commit。详见 <code>个人工作台/求职/20-能力池.md</code> F4/F5。</p></section>
+<section><h2>结果</h2><p>别人能按 5 条命令验、按交接件接手；开工前就知道验收会卡在哪。</p></section>
+<section><h2>对应 JD 哪一条</h2><p>需求分析、PRD/文档、AI 产品、方案/交付、FDE、验收标准、需求对齐（JD 词频：需求分析 24 条、PRD 23 条、文档 172 条）。</p></section>
+<section><h2>边界与待核实</h2><p>五层拆解属于本人自述、未逐层核；本案例涉及前公司/甲方项目，未经授权不展示公司名、客户名、真实需求原文与内部路径；没有「跨部门协作」证据，不写。若前公司授权不明，此页只保留「方法案例」表述，不上具体客户内容。</p></section>
+
+</main>
+</body>
+</html>

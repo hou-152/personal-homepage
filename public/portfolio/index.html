@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>侯斯博 · 作品集</title>
+<style>
+:root { --ink:#14171c; --muted:#5c6673; --line:#e3ded2; --card:#fffdf7; --paper:#f8f5ee; --accent:#c8462e; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; color:var(--ink); background:var(--paper); line-height:1.7; }
+main { max-width: 860px; margin: 0 auto; padding: 28px 20px 64px; }
+a { color: var(--ink); }
+.kicker { color: var(--accent); font-size: 13px; letter-spacing: .08em; margin: 0 0 8px; font-weight: 700; }
+h1 { font-size: clamp(26px, 4.5vw, 40px); line-height: 1.25; margin: 0 0 14px; }
+h2 { font-size: 20px; margin: 28px 0 8px; }
+.lede { font-size: 17px; color: #333; }
+.meta { font-size: 14px; color: var(--muted); }
+.cards { display: grid; gap: 14px; margin-top: 26px; }
+.card { display:block; text-decoration:none; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; }
+.card:hover { border-color: var(--accent); }
+.card h2 { margin: 6px 0; font-size: 18px; }
+.card p { margin: 4px 0; font-size: 14px; color: #444; }
+.card .tag { font-size: 12px; color: var(--accent); font-weight: 700; letter-spacing: .05em; }
+.card .num { font-weight: 700; font-size: 15px; }
+.card .go { display:inline-block; margin-top:6px; color:var(--accent); font-weight:700; font-size:14px; }
+.card.muted { background: #f2efe7; }
+.foot { font-size: 12px; color: var(--muted); margin-top: 28px; }
+section { background: var(--card); border:1px solid var(--line); border-radius: 12px; padding: 4px 18px 14px; margin: 14px 0; }
+table { width:100%; border-collapse: collapse; font-size:14px; margin: 8px 0; }
+th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; }
+th { background:#f0ece2; }
+code { background:#ece7db; padding:1px 5px; border-radius:4px; }
+ul { padding-left: 20px; }
+@media (prefers-color-scheme: dark) { body { background:#16181c; color:#eee; } .card, section { background:#1f2228; border-color:#343941; } .card p, .lede { color:#c9cdd3; } .foot, .meta { color:#9aa2ad; } a { color:#eee; } th { background:#2a2e35; } code { background:#2c3038; } }
+</style>
+</head>
+<body>
+<main>
+<div class="hero">
+  <p class="kicker">侯斯博 · Portfolio 2026</p>
+  <h1>我把散落的对话，<br>做成能跑的规则和能验收的交付。</h1>
+  <p class="lede">文档不是写完就算：每个数字能回到文件，每条规则能追到一次真实误判，每个交付都带验收标准。</p>
+  <p class="meta">可实习 6 个月｜每周 5–6 天｜12-16 可到岗｜深圳 / 广州</p>
+</div>
+<div class="cards">
+  <a class="card" href="module-a.html">
+    <span class="tag">文档 / 规则工程</span>
+    <h2>把 15 万条社群对话压成 18 个议题，把日报规则写成 21 条可执行规则</h2>
+    <p class="num">149,488 → 4,796 → 1,566 → 71 → 18</p>
+    <p>每条规则带 why / how / source；v1 到 v14，由真实误判驱动。</p>
+    <span class="go">看案例 →</span>
+  </a>
+  <a class="card" href="module-b.html">
+    <span class="tag">数据批处理 / 可靠性</span>
+    <h2>10.52 小时给 3 万张图建语义索引</h2>
+    <p class="num">30,876 张｜30,291 新描述｜成功率 98.48%</p>
+    <p>先小样本定参数，再看护、断点续跑、算账；失败 466 条，不写零失败。</p>
+    <span class="go">看案例 →</span>
+  </a>
+  <a class="card" href="module-c.html">
+    <span class="tag">需求拆解 / 交付</span>
+    <h2>把一段模糊需求拆成 7 张表与 3 个可验收数字</h2>
+    <p class="num">7 张表｜3 个验收数字｜130 行交接</p>
+    <p>超出我当时的权限范围或缺乏证据的部分已标「待核实」，未写成已完成。</p>
+    <span class="go">看案例 →</span>
+  </a>
+  <a class="card muted" href="https://hou-152.github.io/personal-homepage/">
+    <span class="tag">已有作品</span>
+    <h2>个人作品主页</h2>
+    <p>AI 信息日报与内容策展管线、饮食配比计算器、个人主页本身。</p>
+    <span class="go">打开主页 →</span>
+  </a>
+</div>
+<p class="foot">个人项目与已脱敏案例；不展示群名、昵称、聊天原文或前公司/客户未公开资料。数字口径：20-能力池 2026-11-19；14,187→208 与逐日页 14,521→207 二选一，取前者（20-能力池 N14）。</p>
+
+</main>
+</body>
+</html>

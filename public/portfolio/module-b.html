@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>案例 B：10.52 小时给 3 万张图建语义索引</title>
+<style>
+:root { --ink:#14171c; --muted:#5c6673; --line:#e3ded2; --card:#fffdf7; --paper:#f8f5ee; --accent:#c8462e; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; color:var(--ink); background:var(--paper); line-height:1.7; }
+main { max-width: 860px; margin: 0 auto; padding: 28px 20px 64px; }
+a { color: var(--ink); }
+.kicker { color: var(--accent); font-size: 13px; letter-spacing: .08em; margin: 0 0 8px; font-weight: 700; }
+h1 { font-size: clamp(26px, 4.5vw, 40px); line-height: 1.25; margin: 0 0 14px; }
+h2 { font-size: 20px; margin: 28px 0 8px; }
+.lede { font-size: 17px; color: #333; }
+.meta { font-size: 14px; color: var(--muted); }
+.cards { display: grid; gap: 14px; margin-top: 26px; }
+.card { display:block; text-decoration:none; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; }
+.card:hover { border-color: var(--accent); }
+.card h2 { margin: 6px 0; font-size: 18px; }
+.card p { margin: 4px 0; font-size: 14px; color: #444; }
+.card .tag { font-size: 12px; color: var(--accent); font-weight: 700; letter-spacing: .05em; }
+.card .num { font-weight: 700; font-size: 15px; }
+.card .go { display:inline-block; margin-top:6px; color:var(--accent); font-weight:700; font-size:14px; }
+.card.muted { background: #f2efe7; }
+.foot { font-size: 12px; color: var(--muted); margin-top: 28px; }
+section { background: var(--card); border:1px solid var(--line); border-radius: 12px; padding: 4px 18px 14px; margin: 14px 0; }
+table { width:100%; border-collapse: collapse; font-size:14px; margin: 8px 0; }
+th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; }
+th { background:#f0ece2; }
+code { background:#ece7db; padding:1px 5px; border-radius:4px; }
+ul { padding-left: 20px; }
+@media (prefers-color-scheme: dark) { body { background:#16181c; color:#eee; } .card, section { background:#1f2228; border-color:#343941; } .card p, .lede { color:#c9cdd3; } .foot, .meta { color:#9aa2ad; } a { color:#eee; } th { background:#2a2e35; } code { background:#2c3038; } }
+</style>
+</head>
+<body>
+<main>
+<p class="kicker"><a href="index.html">← 作品集</a></p>
+<h1>10.52 小时给 3 万张图建语义索引</h1>
+<section><h2>问题</h2><p>30,876 张图没有语义描述；直接批量调模型可能会跑一半卡死、失败被吞、成本算不清。</p></section>
+<section><h2>我做了什么（借助 AI 编程工具完成脚本，不写成独立工程能力）</h2>
+<ul>
+<li>先做参数试验：3 张图 × 4 组参数（max_tokens 1200/300 × 是否带推理），发现 300 出空描述，定 1200。</li>
+<li>批量 63 批、10 并发，约 1.25 秒/张；外层看护：心跳 20 分钟无进展就重启，上限 12 次；看到 DRAINED 主动收工。</li>
+<li>成本双口径：等价总价 $13.99（现金支出 0，额度抵扣）。源文件另标「$0.000642/张」与总价按 30,291 次算不平，本页不写单价。</li>
+</ul>
+</section>
+<section><h2>证据</h2>
+<table>
+<tr><th>项</th><th>数</th><th>口径</th></tr>
+<tr><td>图片总量</td><td>30,876 张</td><td>—</td></tr>
+<tr><td>原索引有效</td><td>498</td><td>—</td></tr>
+<tr><td>本轮新增</td><td>30,291</td><td>—</td></tr>
+<tr><td>合计有效</td><td>30,789</td><td>覆盖率 99.7% = 30,789 / 30,876</td></tr>
+<tr><td>调用成功 / 失败</td><td>30,291 / 466</td><td>成功率 98.48% = 30,291 / 30,757</td></tr>
+<tr><td>耗时 / 并发</td><td>10.52 小时 / 10 并发</td><td>约 1.25 秒/张</td></tr>
+</table>
+</section>
+<section><h2>结果</h2><p>3 万张图有了语义描述，批跑得完、能续、能停、成本能算清。</p></section>
+<section><h2>对应 JD 哪一条</h2><p>AI 应用/运营、AI 产品（偏落地）、批处理、数据清洗/处理、可靠性、成本核算（JD 词频：Python 221 条、数据清洗 27 条、评测 82 条）。</p></section>
+<section><h2>边界与待核实</h2><p>这是「批量生成描述」，不是图片理解闭环；63 批里有失败被收敛到 0，不是零失败；看护重启 12 次不是稳定性好。脚本借助 AI 完成，不声称独立工程能力。公开页：全量 340/632（53.8%）可追溯原消息，未归因部分不写死。</p></section>
+
+</main>
+</body>
+</html>

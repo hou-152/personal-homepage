@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>案例 A：15 万条社群对话 → 18 个议题 → 21 条规则</title>
+<style>
+:root { --ink:#14171c; --muted:#5c6673; --line:#e3ded2; --card:#fffdf7; --paper:#f8f5ee; --accent:#c8462e; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; color:var(--ink); background:var(--paper); line-height:1.7; }
+main { max-width: 860px; margin: 0 auto; padding: 28px 20px 64px; }
+a { color: var(--ink); }
+.kicker { color: var(--accent); font-size: 13px; letter-spacing: .08em; margin: 0 0 8px; font-weight: 700; }
+h1 { font-size: clamp(26px, 4.5vw, 40px); line-height: 1.25; margin: 0 0 14px; }
+h2 { font-size: 20px; margin: 28px 0 8px; }
+.lede { font-size: 17px; color: #333; }
+.meta { font-size: 14px; color: var(--muted); }
+.cards { display: grid; gap: 14px; margin-top: 26px; }
+.card { display:block; text-decoration:none; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; }
+.card:hover { border-color: var(--accent); }
+.card h2 { margin: 6px 0; font-size: 18px; }
+.card p { margin: 4px 0; font-size: 14px; color: #444; }
+.card .tag { font-size: 12px; color: var(--accent); font-weight: 700; letter-spacing: .05em; }
+.card .num { font-weight: 700; font-size: 15px; }
+.card .go { display:inline-block; margin-top:6px; color:var(--accent); font-weight:700; font-size:14px; }
+.card.muted { background: #f2efe7; }
+.foot { font-size: 12px; color: var(--muted); margin-top: 28px; }
+section { background: var(--card); border:1px solid var(--line); border-radius: 12px; padding: 4px 18px 14px; margin: 14px 0; }
+table { width:100%; border-collapse: collapse; font-size:14px; margin: 8px 0; }
+th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; }
+th { background:#f0ece2; }
+code { background:#ece7db; padding:1px 5px; border-radius:4px; }
+ul { padding-left: 20px; }
+@media (prefers-color-scheme: dark) { body { background:#16181c; color:#eee; } .card, section { background:#1f2228; border-color:#343941; } .card p, .lede { color:#c9cdd3; } .foot, .meta { color:#9aa2ad; } a { color:#eee; } th { background:#2a2e35; } code { background:#2c3038; } }
+</style>
+</head>
+<body>
+<main>
+<p class="kicker"><a href="index.html">← 作品集</a></p>
+<h1>15 万条社群对话 → 18 个议题 → 21 条可执行规则</h1>
+<section><h2>问题</h2><p>四个群、约十八个月、149,488 条对话；要把它们整理成可复看的内容，而不是每天重新读群。</p></section>
+<section><h2>我做了什么</h2>
+<ul>
+<li>用确定性脚本初筛 4,796 条，再精读 1,566 条，得到 71 个源级议题、归并成 18 个大议题（按跨群复现度 + 强度定级 S10 / A5 / B3）。</li>
+<li>把日报规则写成 21 条、8 个栏目，每条带 <code>why / how / source</code>，11 条带正则参数；从 v1 改到 v14，每次由一次具体误判驱动（行话报价漏判、打卡误入机会等）。</li>
+<li>解决「同一条进两栏」：从包含法改成排除法，用 used 集合互斥取用。</li>
+<li>14,187 条消息压成 208 条待办；某栏没有内容就写「今天没有」，宁缺不凑。</li>
+</ul>
+</section>
+<section><h2>证据</h2>
+<table>
+<tr><th>项</th><th>数</th></tr>
+<tr><td>原始对话</td><td>149,488 条（4 个群，约 18 个月）</td></tr>
+<tr><td>漏斗</td><td>4,796 → 1,566 → 71 → 18</td></tr>
+<tr><td>规则</td><td>21 条（8 栏，11 条带正则），v14；每条带 why/how/source</td></tr>
+<tr><td>待办</td><td>14,187 → 208（另逐日页有 14,521→207 口径，二选一；此处取前者）</td></tr>
+<tr><td>规则 vs 模型对照</td><td>同日 108 条候选；抽测 10 条、8 条准（小样本，别当大样本评测）</td></tr>
+</table>
+</section>
+<section><h2>结果</h2><p>从「看群」变成「看规则产出的日报」；规则可审、可改、每一条都知道为什么这么分。</p></section>
+<section><h2>对应 JD 哪一条</h2><p>文档/规则产出、需求分析、数据清洗、AI 工作流、内容运营（JD 词频见 <code>09-岗位名与高频要求Top10</code>：文档 172 条、需求分析 24 条、工作流 69 条）。</p></section>
+<section><h2>2 分钟讲法</h2><p>「我面对的是四个群、约十八个月、十五万条对话。我先用确定性脚本初筛，再精读，最后把日报规则写成可执行规则。结果就是 18 个议题、21 条规则、208 条待办。最有含金量的是规则来自真实误判，不是一次拍脑袋。」</p></section>
+<section><h2>边界与待核实</h2><p>数据来自 4 个群约 18 个月，不是单一群；公开页只放汇总数字、自己写的规则与去标识化例子，不含群名、昵称、聊天原文。抽测 10 条、8 条准，是小样本。</p></section>
+
+</main>
+</body>
+</html>
